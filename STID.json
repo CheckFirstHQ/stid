@@ -1,0 +1,2759 @@
+{
+  "type": "bundle",
+  "id": "bundle--7373cb61-e4ec-4a6c-947e-ce82e34a0dba",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "marking-definition",
+      "spec_version": "2.1",
+      "id": "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a",
+      "created": "2026-12-14T00:00:00.000Z",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "definition_type": "statement",
+      "definition": {
+        "statement": "STID is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). STID is adapted from the DISARM Framework by DISARM Foundation, licensed under CC BY-SA 4.0 (https://github.com/DISARMFoundation/DISARMframeworks). STID is a simplified version of DISARM for teaching purposes. DISARM Foundation does not endorse STID. Provided as-is, without warranties of any kind."
+      }
+    },
+    {
+      "type": "identity",
+      "id": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "name": "Check First Oy",
+      "identity_class": "organization",
+      "created": "2025-03-31T13:55:58.415538Z",
+      "modified": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "type": "x-stid-framework",
+      "id": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "name": "Standardised Tracking for Influence and Disinformation (STID)",
+      "version": "1.0",
+      "description": "A simplified version of the DISARM Framework for teaching purposes: an introduction to DISARM for a non-specialist audience.",
+      "created": "2025-03-31T13:55:58.415557Z",
+      "modified": "2026-12-14T00:00:00.000Z",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ],
+      "external_references": [
+        {
+          "source_name": "STID",
+          "description": "Standardised Tracking for Influence and Disinformation"
+        },
+        {
+          "source_name": "DISARM Framework",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks",
+          "description": "STID is adapted from the DISARM Framework by DISARM Foundation, licensed under CC BY-SA 4.0."
+        },
+        {
+          "source_name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--4ac2c14b-cf96-41fd-b268-12e3ecbce252",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415628Z",
+      "modified": "2025-03-31T13:55:58.415630Z",
+      "name": "Strategic Planning and Objective Setting",
+      "description": "Developing comprehensive strategies and setting clear objectives to guide influence campaigns towards specific, impactful goals.",
+      "stid_id": "T1",
+      "response_strategy": "- Fact-checking\n- Journalistic reporting",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "TA01",
+          "name": "Plan Strategy",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA01.md"
+        },
+        {
+          "external_id": "TA02",
+          "name": "Plan Objectives",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA02.md"
+        },
+        {
+          "external_id": "TA13",
+          "name": "Target Audience Analysis",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA13.md"
+        },
+        {
+          "external_id": "TA14",
+          "name": "Develop Narratives",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA14.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--ac8b3ffc-3e17-400e-9ffe-de579cd12f15",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415649Z",
+      "modified": "2025-03-31T13:55:58.415650Z",
+      "name": "Goal Setting and Campaign Design",
+      "description": "Establishing precise aims and crafting a structured plan for an influence campaign to effectively influence the target audience and achieve desired outcomes.",
+      "stid_id": "T1.001",
+      "tactic_ref": "x-stid-tactic--4ac2c14b-cf96-41fd-b268-12e3ecbce252",
+      "objective_indicators": "- Discovery of strategic documents or communications outlining influence goals.; \n- Patterns of content aligning with specific strategic narratives.",
+      "procedures": "- Drafting strategic plans that outline influence goals, target audiences, and key narratives.\n- Coordinating internally through secure channels to refine objectives and finalize campaign details.\n- Designing dissemination methods, including the selection of platforms, timing, and amplification tactics.\n- Creating or acquiring tools, resources, and templates necessary to execute the campaign.\n- Testing narratives or tactics on controlled audiences before large-scale deployment.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "TA01",
+          "name": "Plan Strategy",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA01.md"
+        },
+        {
+          "external_id": "TA02",
+          "name": "Plan Objectives",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA02.md"
+        },
+        {
+          "external_id": "T0074",
+          "name": "Determine Strategic Ends",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0074.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--229b87c7-8f15-4757-b4a7-ea762f530fcb",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415671Z",
+      "modified": "2025-03-31T13:55:58.415672Z",
+      "name": "Target Audience Exploitation",
+      "description": "Leveraging acquired datasets and analyzing societal dynamics to identify and exploit key audience segments' strengths, weaknesses, and vulnerabilities, ensuring influence efforts are targeted effectively.",
+      "stid_id": "T1.002",
+      "tactic_ref": "x-stid-tactic--4ac2c14b-cf96-41fd-b268-12e3ecbce252",
+      "objective_indicators": "- Targeted messaging exploiting known societal divisions or vulnerabilities.; \n- A/B testing of messages to refine targeting.;\n- Scraping Targeting Specific communities.",
+      "procedures": "- Analyzing demographic and psychographic data to identify societal vulnerabilities or key audience segments.\n- Scraping and aggregating social media content to gather insights on specific communities' behaviors and sentiments.\n- Reviewing reports, studies, or other materials that outline societal weaknesses or divisions.\n- Mapping relationships, networks, or influencers within target communities to identify leverage points.\n- Identifying cultural, economic, or political fault lines to exploit for maximum influence impact.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "TA13",
+          "name": "Target Audience Analysis",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA13.md"
+        },
+        {
+          "external_id": "T0072",
+          "name": "Segment Audiences",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0072.md"
+        },
+        {
+          "external_id": "T0073",
+          "name": "Determine Target Audiences",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0073.md"
+        },
+        {
+          "external_id": "T0081",
+          "name": "Identify Social and Technical Vulnerabilities",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0081.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--2db6cd9e-297b-4034-9a32-44db88ad0954",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415689Z",
+      "modified": "2025-03-31T13:55:58.415690Z",
+      "name": "Development of Master Stories",
+      "description": "Developing overarching stories or themes that serve as the foundation for influence efforts, ensuring consistency and resonance across all messaging.",
+      "stid_id": "T1.003",
+      "tactic_ref": "x-stid-tactic--4ac2c14b-cf96-41fd-b268-12e3ecbce252",
+      "objective_indicators": "- Sudden targeting of niche demographics with highly tailored content.\n- Use of personal data that suggests data breaches or purchases from brokers.\n- Targeted messaging exploiting known societal divisions or vulnerabilities.\n- A/B testing of messages to refine targeting strategies.\n- Evidence of social media scraping targeting specific communities.",
+      "procedures": "- Crafting overarching narratives that align with strategic objectives and resonate with target audiences.\n- Iterating and refining narrative drafts through internal collaboration and feedback.\n- Embedding key themes, slogans, or recurring phrases to ensure consistency across all messaging.\n- Designing content deployment plans to synchronize narrative dissemination across platforms and timelines.\n- Testing narrative elements in small-scale campaigns to gauge audience response before large-scale rollout.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0082",
+          "name": "Develop New Narratives",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0082.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--71ace616-b3aa-4e41-9218-d1bcb55e80e6",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415717Z",
+      "modified": "2025-03-31T13:55:58.415719Z",
+      "name": "Leverage Mainstream Stories",
+      "description": "Adapting and exploiting narratives already present within a target community to make unverified claims more relatable and convincing, thereby increasing its impact.",
+      "stid_id": "T1.004",
+      "tactic_ref": "x-stid-tactic--4ac2c14b-cf96-41fd-b268-12e3ecbce252",
+      "objective_indicators": "- Sudden spikes in content aligning with existing narratives but introducing misleading elements.; \n- New accounts amplifying specific narratives without prior engagement history.",
+      "procedures": "- Acquiring personal or demographic data through hacking, data breaches, or illicit purchases to build audience profiles.\n- Scraping and aggregating social media content to gather insights on specific communities' behaviors and sentiments.\n- Analyzing demographic and psychographic data to identify societal vulnerabilities or key audience segments.\n- Reviewing reports, studies, and other materials to pinpoint cultural, economic, or political fault lines for exploitation.\n- Mapping relationships, networks, or influencers within target communities to identify leverage points for influence.\n- Deploying segmented messaging tailored to the characteristics of specific audience groups.\n- Leveraging dark web marketplaces or forums to refine segmentation strategies and acquire additional data.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0003",
+          "name": "Leverage Existing Narratives",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--48307f04-dacf-48b8-8140-93e0da6d77b3",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415746Z",
+      "modified": "2025-03-31T13:55:58.415747Z",
+      "name": "Create Competing Stories",
+      "description": "Introducing alternative explanations or stories designed to confuse, distract, or undermine the truth, sowing doubt and uncertainty among the audience.",
+      "stid_id": "T1.005",
+      "tactic_ref": "x-stid-tactic--4ac2c14b-cf96-41fd-b268-12e3ecbce252",
+      "objective_indicators": "- Multiple conflicting narratives emerging from similar sources.; \n- Information that counters established facts with unverified claims.;\n- Social media analysis showing bots pushing divergent narratives.",
+      "procedures": "- Developing alternative explanations or stories that contradict established facts to confuse or distract the audience.  \n- Creating and disseminating content that undermines the credibility of verified information.  \n- Establishing new platforms, such as websites or social media accounts, to promote competing narratives.  \n- Coordinating automated accounts or bots to amplify and spread divergent narratives.  \n- Tailoring alternative narratives to exploit pre-existing doubts or divisions within the target audience.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0004",
+          "name": "Develop Competing Narratives",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0004.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--df3eaae1-c9df-487d-a0cf-c005eee71468",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415762Z",
+      "modified": "2025-03-31T13:55:58.415763Z",
+      "name": "Erode Trust in Institutions",
+      "description": "Activities aimed at undermining public confidence in government, media, or other institutions to destabilize societal trust.",
+      "stid_id": "T1.006",
+      "tactic_ref": "x-stid-tactic--4ac2c14b-cf96-41fd-b268-12e3ecbce252",
+      "objective_indicators": "- Content questioning the legitimacy of institutions without evidence.; \n- Narratives promoting conspiracy theories about institutional corruption.",
+      "procedures": "- Crafting and disseminating false or misleading stories that mimic credible sources to discredit institutions.  \n- Producing and amplifying content that highlights real or exaggerated failings of institutions to fuel distrust.  \n- Creating and sharing fabricated evidence designed to undermine the credibility of authorities.  \n- Leveraging phishing or hacking techniques to compromise institutional communications and expose or manipulate information.  \n- Exploiting public concerns or existing grievances to intensify negative sentiment toward institutions.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0135",
+          "name": "Undermine",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0135.md"
+        },
+        {
+          "external_id": "T0075",
+          "name": "Dismiss",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0075.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--8fa7ba8e-6542-4e26-bbf6-f8ce9b942b55",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415783Z",
+      "modified": "2025-03-31T13:55:58.415785Z",
+      "name": "Destabilize Social Structure",
+      "description": "Initiatives designed to disrupt societal norms and stability by promoting chaos and disorder.",
+      "stid_id": "T1.007",
+      "tactic_ref": "x-stid-tactic--4ac2c14b-cf96-41fd-b268-12e3ecbce252",
+      "objective_indicators": "- Promotion of civil unrest or encouraging disregard for laws.; \n- Content inciting violence or illegal activities.",
+      "procedures": "- Disseminating content that incites protests, strikes, or civil unrest to disrupt societal order.  \n- Promoting and amplifying divisive messaging aimed at exploiting cultural, political, or social tensions.  \n- Distributing materials or content that encourage illegal or destabilizing activities within communities.  \n- Leveraging encrypted or anonymous platforms to coordinate and plan disruptive actions.  \n- Amplifying narratives that challenge established societal norms to foster confusion and discord.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0079",
+          "name": "Divide",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0079.md"
+        },
+        {
+          "external_id": "T0135.003",
+          "name": "Subvert",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0135.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--a86ed547-364b-463c-8a16-0979a878c0cc",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415799Z",
+      "modified": "2025-03-31T13:55:58.415800Z",
+      "name": "Create Hostility",
+      "description": "Efforts to foster animosity between different social or political groups to widen divisions.",
+      "stid_id": "T1.008",
+      "tactic_ref": "x-stid-tactic--4ac2c14b-cf96-41fd-b268-12e3ecbce252",
+      "objective_indicators": "- Content that demonizes specific groups.; \n- Narratives that blame certain communities for societal issues.",
+      "procedures": "- Crafting and distributing content that promotes hate speech or negative stereotypes about specific groups.  \n- Amplifying divisive narratives to deepen existing social or political divisions.  \n- Coordinating targeted harassment campaigns against individuals, organizations, or communities.  \n- Producing and spreading malicious content intended to provoke anger, fear, or calls for retaliation.  \n- Exploiting tensions through fabricated stories or manipulated media to incite hostility and conflict.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0140.003",
+          "name": "Spread Hate",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0140.003.md"
+        },
+        {
+          "external_id": "T0135.004",
+          "name": "Polarise",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0135.004.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--629635fe-3cf8-416a-bc3b-bc76b05cd6d9",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415834Z",
+      "modified": "2025-03-31T13:55:58.415835Z",
+      "name": "Create Fear",
+      "description": "Strategies aimed at instilling fear among the population to manipulate behavior and perceptions.",
+      "stid_id": "T1.009",
+      "tactic_ref": "x-stid-tactic--4ac2c14b-cf96-41fd-b268-12e3ecbce252",
+      "objective_indicators": "- Spreading alarming but unverified information about threats.; \n- Emphasis on imminent dangers without credible sources.",
+      "procedures": "- Disseminating alarming messages or warnings about fabricated or exaggerated threats to public safety.  \n- Creating and amplifying fake alerts related to health crises, security risks, or environmental dangers.  \n- Producing manipulated media, such as photos or videos, designed to provoke panic or anxiety.  \n- Leveraging social media and messaging platforms to rapidly spread fear-inducing content.  \n- Exploiting rumors or conspiracy theories to reinforce fear and uncertainty within target audiences.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0078",
+          "name": "Dismay",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0078.md"
+        },
+        {
+          "external_id": "T0140.002",
+          "name": "Intimidate",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0140.002.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--0be849a5-cafb-47c2-8e63-29f91ce2cf92",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415845Z",
+      "modified": "2025-03-31T13:55:58.415847Z",
+      "name": "Development of Personas and Networks",
+      "description": "Building or infiltrating networks and creating personas to disseminate unverified claims effectively while appearing authentic and trustworthy.",
+      "stid_id": "T2",
+      "response_strategy": "- Strengthening defender networks\n- Promoting diverse viewpoints",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "TA15",
+          "name": "Establish Assets",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA15.md"
+        },
+        {
+          "external_id": "TA16",
+          "name": "Establish Legitimacy",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA16.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--8561a9a2-f770-4eea-a7b4-f9c4ebfd1d61",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415864Z",
+      "modified": "2025-03-31T13:55:58.415865Z",
+      "name": "Create Fake Social Media Profiles and Groups",
+      "description": "Establishing inauthentic accounts and online communities that mimic real users or groups to spread unverified claims and manipulate public discourse.",
+      "stid_id": "T2.001",
+      "tactic_ref": "x-stid-tactic--0be849a5-cafb-47c2-8e63-29f91ce2cf92",
+      "objective_indicators": "- Profiles with minimal personal content but high activity levels.; \n- Groups that appear recently created but have rapid membership growth.",
+      "procedures": "- Profiles with minimal personal content but unusually high activity levels.\n- Groups that appear recently created but experience rapid and inorganic membership growth.\n- Identical or scripted posts and interactions among multiple accounts.\n- Sudden emergence of accounts promoting coordinated narratives.\n- Use of profile images sourced from stock photo libraries, AI generation, or stolen identities.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0143.002",
+          "name": "Fabricated Persona",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0143.002.md"
+        },
+        {
+          "external_id": "T0092.003",
+          "name": "Create Community or Sub-Group",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0092.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--f1a96e77-b1d5-4f89-baff-41b564e37788",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415887Z",
+      "modified": "2025-03-31T13:55:58.415888Z",
+      "name": "Create Fake Experts",
+      "description": "Fabricating personas presented as authorities or specialists to lend false credibility to unverified claims content and sway public opinion.",
+      "stid_id": "T2.002",
+      "tactic_ref": "x-stid-tactic--0be849a5-cafb-47c2-8e63-29f91ce2cf92",
+      "objective_indicators": "- Experts with no verifiable credentials or professional history.;\n- Content frequently citing authorities who cannot be independently verified.;\n- Anomalies in academic citations, such as nonexistent or inconsistent publication records.;\n- Sudden appearances of “experts” in niche fields aligned with disinformation narratives.;\n- Profiles claiming affiliations with unverified institutions or organizations.",
+      "procedures": "- Producing fabricated academic papers, research, or publications attributed to fake experts to build their perceived authority.\n- Designing fabricated personas with fake credentials or affiliations to present as credible authorities.  \n- Producing content attributed to these personas, such as articles, interviews, or social media posts, to support unverified claims.  \n- Citing fake experts frequently across various channels to bolster the credibility of unverified claims narratives.  \n- Creating profiles or digital footprints that appear authentic but lack verifiable professional or academic history.  \n- Using manipulated or fabricated publication records to establish the appearance of expertise.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0045",
+          "name": "Use Fake Experts",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0045.md"
+        },
+        {
+          "external_id": "T0097.108",
+          "name": "Expert Persona",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0097.108.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--ffa614b9-b490-4505-a7ec-3fbd0a9fe819",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415902Z",
+      "modified": "2025-03-31T13:55:58.415903Z",
+      "name": "Hijack Legitimate Accounts",
+      "description": "Taking over real accounts, often with an established following, to disseminate unverified claims under a trusted identity, thereby enhancing credibility.",
+      "stid_id": "T2.003",
+      "tactic_ref": "x-stid-tactic--0be849a5-cafb-47c2-8e63-29f91ce2cf92",
+      "objective_indicators": "- Sudden changes in account behavior or content focus.; \n- Complaints of unauthorized account access.",
+      "procedures": "- Gaining unauthorized access to legitimate accounts through credential theft, phishing, or other cyberattacks.  \n- Posting unverified claims under the guise of the trusted identity to exploit their credibility.  \n- Altering account settings or details to prevent detection or recovery by the original owner.  \n- Leveraging the established follower base of the hijacked account to amplify unverified claims narratives.  \n- Coordinating the takeover of multiple accounts to create a network effect and increase the perceived legitimacy of claims.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0150.005",
+          "name": "Compromised Asset",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0150.005.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--85f56e9f-4eba-463a-8cf6-1db7c759c64c",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415921Z",
+      "modified": "2025-03-31T13:55:58.415922Z",
+      "name": "Use Concealment and Anonymity",
+      "description": "Operating anonymously or using pseudonyms to avoid attribution, making it difficult to trace activities back to the originators and maintain plausible deniability.",
+      "stid_id": "T2.004",
+      "tactic_ref": "x-stid-tactic--0be849a5-cafb-47c2-8e63-29f91ce2cf92",
+      "objective_indicators": "- Accounts with no personal information or using generic profile images.; \n- Content posted through VPNs or anonymizing services.",
+      "procedures": "- Creating accounts using anonymized email services and false or minimal personal information to avoid identification.  \n- Operating through proxy servers, VPNs, or anonymizing networks to mask the origin of activities.  \n- Maintaining pseudonymous or generic user profiles with no verifiable personal details to avoid attribution.  \n- Utilizing encrypted communication platforms to coordinate activities securely and privately.  \n- Regularly rotating accounts or digital identities to further obscure connections to the originators.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0128",
+          "name": "Conceal Information Assets",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0128.md"
+        },
+        {
+          "external_id": "T0129",
+          "name": "Conceal Operational Activity",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0129.md"
+        },
+        {
+          "external_id": "T0130",
+          "name": "Conceal Infrastructure",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0130.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--b666411a-068b-4274-a065-56636b22e39c",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415935Z",
+      "modified": "2025-03-31T13:55:58.415936Z",
+      "name": "Honeypot",
+      "description": "Creating fake profiles or pages to gather information on opponents' supporters or to entrap individuals.",
+      "stid_id": "T2.005",
+      "tactic_ref": "x-stid-tactic--0be849a5-cafb-47c2-8e63-29f91ce2cf92",
+      "objective_indicators": "- Engagement from opposition groups on decoy profiles.; \n- Collection of personal data from interactions.",
+      "procedures": "- Creating fake profiles or pages designed to attract and interact with specific target groups or individuals.  \n- Engaging with opponents' supporters to gather personal or sensitive information under false pretenses.  \n- Sharing links to malicious websites that harvest user data or install malware on visitors' devices.  \n- Sending friend requests, messages, or interactions to build trust and extract information from unsuspecting individuals.  \n- Leveraging collected data for blackmail, surveillance, or further influence activities.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "none",
+      "disarm_refs": [],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--d078fe49-8ef0-4b48-b56b-4876618e6b01",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415951Z",
+      "modified": "2025-03-31T13:55:58.415952Z",
+      "name": "Luring Influencers",
+      "description": "Attracting influencers or content creators to amplify unverified claims, either openly or covertly, with or without funding.",
+      "stid_id": "T2.006",
+      "tactic_ref": "x-stid-tactic--0be849a5-cafb-47c2-8e63-29f91ce2cf92",
+      "objective_indicators": "- Influencers promoting content inconsistent with their usual topics.; \n- Sudden endorsements from prominent figures.",
+      "procedures": "- Reaching out to influencers with offers of incentives, such as financial rewards or increased visibility, to promote unverified claims.  \n- Crafting tailored messages or content designed to appeal to the influencers' audience and align with their brand.  \n- Providing influencers with prepackaged narratives or materials to ensure consistent dissemination of unverified claims.  \n- Establishing covert financial or non-monetary relationships to incentivize influencers' participation while maintaining plausible deniability.  \n- Encouraging influencers to subtly integrate unverified claims into their content to enhance credibility and reach.  \n- Identifying genuine individuals or influencers likely to share unverified claims unknowingly by framing content as credible and aligned with their values or beliefs.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0039",
+          "name": "Bait Influencer",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0039.md"
+        },
+        {
+          "external_id": "T0100.003",
+          "name": "Co-Opt Influencers",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0100.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--c65aaa08-3837-4eba-bf1e-b02f07c73c9e",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415970Z",
+      "modified": "2025-03-31T13:55:58.415971Z",
+      "name": "Contact Structures",
+      "description": "Using temporary or disposable communication tools, such as burner phones, anonymized emails, or encrypted messaging platforms, to establish accounts and coordinate activities while maintaining operational security.",
+      "stid_id": "T2.007",
+      "tactic_ref": "x-stid-tactic--0be849a5-cafb-47c2-8e63-29f91ce2cf92",
+      "objective_indicators": "- Multiple accounts linked to disposable or temporary contact details.\n- Patterns of frequent changes in communication tools to evade detection.\n- Use of secure apps or anonymizing services uncommon for public users.\n- Communications logs showing irregular or temporary contact methods.",
+      "procedures": "- Registering burner phones, anonymized emails, or temporary numbers for account creation and communication.\n- Frequently rotating contact details or devices to disrupt tracking and maintain anonymity.\n- Relying on encrypted or secure messaging platforms to coordinate actions and exchange sensitive information.\n- Compartmentalizing communications through different tools to limit exposure and mitigate risks.\n- Setting up temporary infrastructure, such as short-lived email accounts or disposable devices, for specific operations.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0129.005",
+          "name": "Coordinate on Encrypted/Closed Networks",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0129.005.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.415979Z",
+      "modified": "2025-03-31T13:55:58.415980Z",
+      "name": "Content Creation and Manipulation",
+      "description": "Generating or altering content to mislead, deceive, or influence the target audience by presenting falsehoods as facts.",
+      "stid_id": "T3",
+      "response_strategy": "- Exposing distortions\n- Research and reporting",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "TA06",
+          "name": "Develop Content",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA06.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--bb05d5e3-1bc8-4d20-a438-4666efead4b7",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416013Z",
+      "modified": "2025-03-31T13:55:58.416014Z",
+      "name": "Generate Information Pollution",
+      "description": "Flooding communication channels with excessive, irrelevant, or misleading information to overwhelm, confuse, and distract the audience from accurate information.",
+      "stid_id": "T3.001",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- High volume of low-quality content in short timeframes.; \n- Content with conflicting information on the same topic.",
+      "procedures": "- Generating and disseminating large volumes of irrelevant or misleading content to dominate communication channels.  \n- Deploying bots or automated accounts to amplify and distribute repetitive or nonsensical information rapidly.  \n- Injecting irrelevant or distracting content into discussions to derail meaningful conversations.  \n- Coordinating multiple accounts to flood social media threads, forums, or comment sections with unverified claims.  \n- Mimicking legitimate sources to introduce confusion and dilute the impact of accurate information.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0049.008",
+          "name": "Generate Information Pollution",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0049.008.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--ded0ad13-19db-4883-b1d5-7a0f87a683cd",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416028Z",
+      "modified": "2025-03-31T13:55:58.416029Z",
+      "name": "Distort Facts",
+      "description": "Twisting, exaggerating, or selectively presenting existing facts to create a misleading narrative that supports the influence operation objectives.",
+      "stid_id": "T3.002",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Content that selectively presents information without context.; \n- Use of sensationalist language to misrepresent facts.",
+      "procedures": "- Modifying or exaggerating existing facts, quotes, or statistics to fit a predetermined narrative.  \n- Crafting misleading headlines that draw attention but distort the content’s actual meaning.  \n- Selectively omitting or emphasizing specific information to manipulate audience perception.  \n- Combining truthful elements with fabricated details to create a convincing but false narrative.  \n- Presenting partial truths or decontextualized facts to mislead and support influence objectives.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0023",
+          "name": "Distort Facts",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0023.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--4cec954f-d80c-4194-b201-1385c50622bb",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416042Z",
+      "modified": "2025-03-31T13:55:58.416044Z",
+      "name": "Create Fake Media",
+      "description": "Producing fabricated or doctored videos, images, or documents to support false narratives and deceive the audience.",
+      "stid_id": "T3.003",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Media with anomalies or inconsistencies upon close examination.; \n- Lack of original sources for the media presented.",
+      "procedures": "- Producing doctored or fabricated videos, images, or documents to lend credibility to false narratives.  \n- Using deepfake technology to create realistic but entirely falsified media content.  \n- Altering metadata to obscure the origin of media files and avoid detection of manipulation.  \n- Generating media with no verifiable source or provenance to prevent authenticity checks.  \n- Creating synthetic images or videos designed to mimic legitimate content while embedding false information.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0086.002",
+          "name": "Develop AI-Generated Images (Deepfakes)",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0086.002.md"
+        },
+        {
+          "external_id": "T0086.003",
+          "name": "Deceptively Edit Images (Cheap Fakes)",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0086.003.md"
+        },
+        {
+          "external_id": "T0087",
+          "name": "Develop Video-Based Content",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0087.md"
+        },
+        {
+          "external_id": "T0088",
+          "name": "Develop Audio-Based Content",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0088.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--78d9682d-0206-479a-85b9-0285c2c8bd43",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416068Z",
+      "modified": "2025-03-31T13:55:58.416069Z",
+      "name": "Leak Altered Documents",
+      "description": "Disseminating genuine documents that have been tampered with to misinform the audience and manipulate perceptions.",
+      "stid_id": "T3.004",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Leaked materials with discrepancies from official versions.; \n- Documents lacking verification from authoritative sources.",
+      "procedures": "- Altering genuine documents to include false or misleading information while maintaining an appearance of authenticity.  \n- Modifying metadata, such as creation dates or authorship, to conceal evidence of tampering.  \n- Distributing altered documents through unofficial or anonymous channels to limit traceability.  \n- Embedding fabricated details within legitimate content to manipulate perceptions and sow doubt.  \n- Presenting altered documents alongside genuine leaks to increase their credibility and impact.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0089.003",
+          "name": "Alter Authentic Documents",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0089.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--4e9b7f41-c881-406f-b924-434327e01898",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416083Z",
+      "modified": "2025-03-31T13:55:58.416084Z",
+      "name": "Memes and Viral Content",
+      "description": "Creating easily shareable and catchy content, such as memes or short videos, designed to spread unverified claims rapidly through social engagement.",
+      "stid_id": "T3.005",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Proliferation of similar images or messages across platforms.; \n- Content designed to evoke strong emotional responses.",
+      "procedures": "- Designing memes or short videos with emotionally charged or provocative imagery to maximize shareability.  \n- Embedding unverified claims within visually engaging and easily digestible content formats.  \n- Coordinating the release of viral content through networks of accounts to amplify reach and engagement.  \n- Leveraging new or anonymous accounts to initiate and spread the content rapidly across platforms.  \n- Tapping into trending topics or cultural references to enhance relatability and dissemination potential.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0086.001",
+          "name": "Develop Memes",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0086.001.md"
+        },
+        {
+          "external_id": "T0115.001",
+          "name": "Share Memes",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0115.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--1af7a068-4abf-45c3-973c-1859ec79f48d",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416101Z",
+      "modified": "2025-03-31T13:55:58.416102Z",
+      "name": "Incorrect Title",
+      "description": "Using titles that do not match the article content to mislead readers and attract clicks.",
+      "stid_id": "T3.006",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Discrepancies between headlines and article bodies.; \n- Sensational titles leading to unrelated content.",
+      "procedures": "- Crafting headlines that intentionally misrepresent the content of articles to attract clicks or mislead readers.  \n- Using sensational or clickbait titles to draw attention while providing unrelated or minimal information in the content.  \n- Embedding misleading titles in social media posts or links to manipulate audience expectations.  \n- Aligning titles with audience biases or emotions to encourage sharing without engagement with the actual content.  \n- Recycling legitimate headlines with altered contexts to distort their original meaning.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0016",
+          "name": "Create Clickbait",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0016.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--768e0e49-9bcf-4143-8505-6992ce299eaf",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416114Z",
+      "modified": "2025-03-31T13:55:58.416114Z",
+      "name": "Unsubstantiated Accusations",
+      "description": "Making claims without evidence to damage reputations or spread false narratives.",
+      "stid_id": "T3.007",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Content alleging misconduct without credible sources.; \n- Repetition of rumors presented as facts.",
+      "procedures": "- Crafting content that makes damaging accusations without providing credible evidence or sources.  \n- Amplifying unverified rumors across various platforms to give the appearance of widespread belief.  \n- Relying on anonymous or unverifiable sources to lend false credibility to the accusations.  \n- Repeating unsubstantiated claims in multiple formats to reinforce their perception as truth.  \n- Using provocative language or imagery to maximize emotional impact and audience engagement.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0135.001",
+          "name": "Smear",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0135.001.md"
+        },
+        {
+          "external_id": "T0140.001",
+          "name": "Defame",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0140.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--7f8b54f4-2667-4b74-b914-92210c4e2461",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416127Z",
+      "modified": "2025-03-31T13:55:58.416128Z",
+      "name": "Caption Inducing Incorrect Interpretation",
+      "description": "Using misleading captions or descriptions to cause misinterpretation of images or videos.",
+      "stid_id": "T3.008",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Captions that contradict visual content.; \n- Text leading to incorrect conclusions about media.",
+      "procedures": "- Writing captions or descriptions that deliberately misrepresent the context or meaning of images or videos.  \n- Pairing unrelated or decontextualized visual content with false or misleading narratives.  \n- Using emotionally charged or suggestive language in captions to provoke specific reactions or interpretations.  \n- Coordinating the distribution of miscaptioned content across platforms to amplify its reach and impact.  \n- Exploiting ambiguities in visual content to reinforce pre-existing biases or false narratives.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0023.001",
+          "name": "Reframe Context",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0023.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--1c0e94d5-17a8-46e7-bdca-656992261588",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416142Z",
+      "modified": "2025-03-31T13:55:58.416143Z",
+      "name": "Image Spin",
+      "description": "Manipulating images to influence perception, including cropping, editing, or using deceptive angles.",
+      "stid_id": "T3.009",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Images that have been altered to misrepresent reality.; \n- Lack of original image sources.",
+      "procedures": "- Cropping images to remove key context and manipulate audience interpretation.  \n- Editing visual elements, such as colors or contrasts, to evoke specific emotions or alter the message.  \n- Using deceptive angles to misrepresent events or subjects and influence perception.  \n- Adding or removing elements from images to create a false narrative or exaggerate impact.  \n- Circulating manipulated images alongside false claims to reinforce influence objectives.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0086.003",
+          "name": "Deceptively Edit Images (Cheap Fakes)",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0086.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--63f78caa-ca30-44ba-949a-6cf78f8a52bc",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416168Z",
+      "modified": "2025-03-31T13:55:58.416169Z",
+      "name": "Selective Copy",
+      "description": "Copying only parts of texts or reports to change the intended meaning or context.",
+      "stid_id": "T3.010",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Excerpts presented without full context.; \n- Omissions that alter the original message.",
+      "procedures": "- Extracting specific sections of texts or reports while omitting key context to alter the original meaning.  \n- Rearranging or rephrasing quotes to fit a predetermined narrative.  \n- Using ellipses or selective cuts to conceal critical information that contradicts the intended message.  \n- Highlighting out-of-context statements to mislead audiences about the source’s intent.  \n- Amplifying the selectively copied content across platforms to reinforce the distorted narrative.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0023.001",
+          "name": "Reframe Context",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0023.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--c434b56b-c996-4b6c-9422-d0354b2b8015",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416181Z",
+      "modified": "2025-03-31T13:55:58.416182Z",
+      "name": "Timing Out of Context",
+      "description": "Sharing old content (e.g., news articles) as if it is recent to mislead the audience.",
+      "stid_id": "T3.011",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Old events presented as current.; \n- Lack of dates or context in reposted content.",
+      "procedures": "- Republishing old news articles, images, or videos without date references to create the illusion of current relevance.  \n- Amplifying outdated content during recent events to manipulate audience perceptions or reactions.  \n- Removing or obscuring timestamps or context that indicates the original timing of the content.  \n- Presenting past incidents as ongoing or new developments to mislead and provoke specific responses.  \n- Leveraging historical events to draw false parallels or support unverified claims narratives.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0023.001",
+          "name": "Reframe Context",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0023.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--65155910-3da2-413d-9c34-7e41db34d6ad",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416196Z",
+      "modified": "2025-03-31T13:55:58.416197Z",
+      "name": "Decontextualized Use of Reliable Sources",
+      "description": "Using credible sources out of context to mislead or support false narratives.",
+      "stid_id": "T3.012",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Credible quotes applied to unrelated topics.; \n- Data from reliable sources used misleadingly.",
+      "procedures": "- Extracting credible information from reliable sources and presenting it out of context to support false narratives.  \n- Misattributing quotes, findings, or data to create a misleading association with reputable sources.  \n- Twisting conclusions or selectively highlighting parts of reports to fit influence objectives.  \n- Citing credible sources in ways that contradict their original intent or findings.  \n- Combining decontextualized content with fabricated elements to enhance its perceived legitimacy.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0023.001",
+          "name": "Reframe Context",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0023.001.md"
+        },
+        {
+          "external_id": "T0042",
+          "name": "Seed Kernel of Truth",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0042.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--60188414-b41c-4ecf-945a-68f9436b99c9",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416210Z",
+      "modified": "2025-03-31T13:55:58.416211Z",
+      "name": "Design/Style Impersonation",
+      "description": "Mimicking the design or style of legitimate sources to lend credibility to unverified claims content.",
+      "stid_id": "T3.013",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Websites or documents resembling official entities.; \n- Use of logos or branding without authorization.",
+      "procedures": "- Creating websites or platforms with design elements closely resembling legitimate sources to deceive audiences.  \n- Using unauthorized logos, branding, or visual styles to mimic credible organizations.  \n- Registering lookalike domains with slight alterations to official URLs to impersonate trusted entities.  \n- Designing fake certificates, seals, or security indicators to falsely signal authenticity.  \n- Producing content that visually aligns with reputable sources to lend false credibility to unverified claims.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0097.202",
+          "name": "News Outlet Persona",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0097.202.md"
+        },
+        {
+          "external_id": "T0143.003",
+          "name": "Impersonated Persona",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0143.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--6eeea994-d0fc-471e-85b9-51d2ec8019f4",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416220Z",
+      "modified": "2025-03-31T13:55:58.416221Z",
+      "name": "Reuse Existing Content",
+      "description": "Recycle or plagiarises content from its own or other previous operation.",
+      "stid_id": "T3.014",
+      "tactic_ref": "x-stid-tactic--97ce1792-cf9d-4032-a91f-63393a66328f",
+      "objective_indicators": "- Plagiarise already used content in a new environment.;\n- TBD",
+      "procedures": "- TBD",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0084",
+          "name": "Reuse Existing Content",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0084.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--2174f74c-d2fd-47ec-86f9-5d52b5d4ba41",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416230Z",
+      "modified": "2025-03-31T13:55:58.416231Z",
+      "name": "Exploitation of Platforms and Channels",
+      "description": "Leveraging the features and algorithms of various platforms and communication channels to maximize the reach and impact of unverified claims.",
+      "stid_id": "T4",
+      "response_strategy": "- Content takedowns\n- Reducing content visibility",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "TA07",
+          "name": "Select Channels and Affordances",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA07.md"
+        },
+        {
+          "external_id": "TA09",
+          "name": "Deliver Content",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA09.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--cb8d60a6-4b05-4ddb-a63f-70e7a772be0a",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416258Z",
+      "modified": "2025-03-31T13:55:58.416260Z",
+      "name": "Manipulate Online Polls",
+      "description": "Creating fake polls or manipulating existing ones to misrepresent public opinion and influence perceptions.",
+      "stid_id": "T4.001",
+      "tactic_ref": "x-stid-tactic--2174f74c-d2fd-47ec-86f9-5d52b5d4ba41",
+      "objective_indicators": "- Polls with skewed results not aligning with credible sources.; \n- Surveys hosted on dubious platforms with little oversight.",
+      "procedures": "- Deploying bots or automated scripts to artificially inflate or skew poll results.  \n- Encouraging coordinated voting campaigns to manipulate outcomes in favor of a specific narrative.  \n- Creating fake or biased polls designed to produce predetermined results and misrepresent public opinion.  \n- Exploiting vulnerabilities in polling platforms to allow multiple votes from the same source.  \n- Amplifying manipulated poll results across media to shape perceptions of public sentiment.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0029",
+          "name": "Online Polls",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0029.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--76b7ec76-c671-4bd8-9e0d-23aa6c9e1ff4",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416278Z",
+      "modified": "2025-03-31T13:55:58.416279Z",
+      "name": "Backstop Personas",
+      "description": "Creating supporting content, interactions, or connections to enhance the credibility of fake personas, making them appear more legitimate.",
+      "stid_id": "T4.002",
+      "tactic_ref": "x-stid-tactic--2174f74c-d2fd-47ec-86f9-5d52b5d4ba41",
+      "objective_indicators": "- Network of interlinked profiles sharing similar questionable content.; \n- Profiles citing each other as references without external validation.",
+      "procedures": "- Establishing a network of interconnected fake personas that interact to reinforce each other's legitimacy.  \n- Coordinating mutual engagement, such as likes, comments, and shares, to simulate authentic activity.  \n- Creating supplementary content, such as blog posts, profiles, or media, to back up the fake personas' narratives.  \n- Synchronizing activity patterns across personas to create the illusion of a cohesive and credible group.  \n- Minimizing interactions with genuine users to avoid scrutiny while maintaining the appearance of authenticity within the network.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0144",
+          "name": "Persona Legitimacy Evidence",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0144.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--424d9213-4931-4f22-8415-10a20176edc5",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416292Z",
+      "modified": "2025-03-31T13:55:58.416293Z",
+      "name": "Search Engine Optimization Manipulation",
+      "description": "Using SEO tactics to promote unverified claims content in search rankings, ensuring it reaches a wider audience searching for related topics.",
+      "stid_id": "T4.003",
+      "tactic_ref": "x-stid-tactic--2174f74c-d2fd-47ec-86f9-5d52b5d4ba41",
+      "objective_indicators": "- Unverified claims appearing prominently in search results for trending topics.; \n- Websites using excessive keywords unrelated to their actual content.",
+      "procedures": "- Implementing black-hat SEO techniques, such as keyword stuffing or cloaking, to improve search engine rankings for unverified claims content.  \n- Creating or acquiring backlinks from low-quality or compromised websites to boost the perceived authority of disinformation sites.  \n- Redirecting unrelated or expired domains to pages promoting unverified claims to exploit existing traffic.  \n- Using targeted keywords related to trending topics to align disinformation content with popular search queries.  \n- Manipulating metadata and tags to mislead search engines and users about the content's credibility or relevance.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0046",
+          "name": "Use Search Engine Optimisation",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0046.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--f83ba46d-2fe2-4819-b180-394cf851375a",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416306Z",
+      "modified": "2025-03-31T13:55:58.416307Z",
+      "name": "Platform Feature Abuse",
+      "description": "Exploiting specific functionalities of platforms, such as live videos, stories, or algorithmic recommendations, to spread unverified claims while avoiding detection.",
+      "stid_id": "T4.004",
+      "tactic_ref": "x-stid-tactic--2174f74c-d2fd-47ec-86f9-5d52b5d4ba41",
+      "objective_indicators": "- Unusual use of platform features inconsistent with typical user behavior.; \n- Content leveraging new or less-regulated features to avoid detection.",
+      "procedures": "- Leveraging live streams or ephemeral content features, such as stories, to disseminate unverified claims quickly before they can be moderated.  \n- Exploiting platform algorithms to boost visibility of false content through coordinated engagement or misleading metadata.  \n- Gaming recommendation systems by artificially inflating interactions to promote unverified claims to broader audiences.  \n- Using platform-specific features, such as hashtags or trending sections, to amplify unverified claims while evading detection.  \n- Abusing content formatting or submission rules to bypass moderation filters and spread unverified claims.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0121",
+          "name": "Manipulate Platform Algorithm",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0121.md"
+        },
+        {
+          "external_id": "T0131",
+          "name": "Exploit TOS/Content Moderation",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0131.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--65633aff-bb11-44ca-bff7-2d057e7f39e7",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416319Z",
+      "modified": "2025-03-31T13:55:58.416320Z",
+      "name": "Use of Websites",
+      "description": "Using specific websites to disseminate unverified claims, including creating new sites or compromising existing ones.",
+      "stid_id": "T4.005",
+      "tactic_ref": "x-stid-tactic--2174f74c-d2fd-47ec-86f9-5d52b5d4ba41",
+      "objective_indicators": "- Emergence of new websites publishing unverified claims.; \n- Legitimate sites hosting unexpected content.",
+      "procedures": "- Registering new domains specifically for disseminating unverified claims, often with anonymized ownership details.  \n- Compromising legitimate websites to host or redirect to unverified claims content.  \n- Hosting disinformation sites on servers linked to malicious activities to obscure origins.  \n- Designing multiple websites with similar templates and branding to create the appearance of a coordinated network.  \n- Using short-lived or disposable domains to minimize traceability and avoid long-term scrutiny.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0152.004",
+          "name": "Website Asset",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0152.004.md"
+        },
+        {
+          "external_id": "T0149.001",
+          "name": "Domain Asset",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0149.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--69f061b0-d488-4b10-b227-9190fb3a8a02",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416349Z",
+      "modified": "2025-03-31T13:55:58.416350Z",
+      "name": "Use of Apps",
+      "description": "Utilizing mobile applications as channels for distributing unverified claims content.",
+      "stid_id": "T4.006",
+      "tactic_ref": "x-stid-tactic--2174f74c-d2fd-47ec-86f9-5d52b5d4ba41",
+      "objective_indicators": "- Apps with unexpected content updates.; \n- New apps gaining rapid popularity with misleading information.",
+      "procedures": "- Developing or repurposing mobile apps to serve as platforms for distributing unverified claims.  \n- Embedding influence content within app features, such as notifications, chat functions, or feeds.  \n- Requiring excessive or unrelated permissions to gather user data for targeted dissemination.  \n- Promoting apps through deceptive descriptions or marketing to attract users unaware of their true purpose.  \n- Leveraging in-app mechanisms, such as automated sharing or recommendation algorithms, to amplify unverified claims.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0147.004",
+          "name": "Mobile App Asset",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0147.004.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--ce19bc2a-b240-408e-b959-5a9ff8c42aa2",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416363Z",
+      "modified": "2025-03-31T13:55:58.416363Z",
+      "name": "Use of Physical Infrastructure",
+      "description": "Employing physical means like pamphlets, billboards, graffiti, and banners to spread unverified claims.",
+      "stid_id": "T4.007",
+      "tactic_ref": "x-stid-tactic--2174f74c-d2fd-47ec-86f9-5d52b5d4ba41",
+      "objective_indicators": "- Distribution of printed materials with unverified claims.; \n- Coordinated physical propaganda appearing in public spaces.",
+      "procedures": "- Printing and distributing pamphlets, flyers, or other materials containing unverified claims to target communities.  \n- Placing unauthorized posters, billboards, or banners in public spaces to disseminate unverified claims.  \n- Organizing physical events or gatherings under false pretenses to spread unverified narratives directly to attendees.  \n- Using graffiti or other forms of street art to deliver provocative messages supporting influence efforts.  \n- Leveraging local physical networks, such as community centers or businesses, to amplify the reach of unverified claims.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "none",
+      "disarm_refs": [],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--b7bdda85-bb4f-4eaf-87ae-7ff2a0546b3d",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416375Z",
+      "modified": "2025-03-31T13:55:58.416376Z",
+      "name": "Amplification and Suppression",
+      "description": "Manipulating the visibility of content to either amplify unverified claims or suppress truthful information, thus controlling the narrative.",
+      "stid_id": "T5",
+      "response_strategy": "- Counter-bot activities\n- Suppressing disinformation",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "TA17",
+          "name": "Maximise Exposure",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA17.md"
+        },
+        {
+          "external_id": "T0124",
+          "name": "Suppress Opposition",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0124.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--88d6d253-f3b1-4066-a0f5-5fa3abc68ee0",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416389Z",
+      "modified": "2025-03-31T13:55:58.416390Z",
+      "name": "Use Bots and Trolls for Amplification",
+      "description": "Deploying automated accounts (bots) or coordinated individuals (trolls) to artificially increase the visibility and perceived popularity of unverified claims content.",
+      "stid_id": "T5.001",
+      "tactic_ref": "x-stid-tactic--b7bdda85-bb4f-4eaf-87ae-7ff2a0546b3d",
+      "objective_indicators": "- Sudden spikes in engagement metrics without organic growth.; \n- Repetition of identical messages by numerous accounts.",
+      "procedures": "- Deploying automated bots to post, share, or like unverified claims content at high frequencies.  \n- Coordinating troll accounts to leave identical or similar comments across platforms, creating an illusion of consensus.  \n- Generating clusters of fake accounts with limited followers to amplify visibility through coordinated activity.  \n- Creating large numbers of accounts simultaneously, often with sequential or algorithmically generated usernames.  \n- Using bots and trolls to target and harass individuals or organizations challenging the unverified claims.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0049.001",
+          "name": "Trolls Amplify and Manipulate",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0049.001.md"
+        },
+        {
+          "external_id": "T0049.003",
+          "name": "Bots Amplify via Automated Forwarding and Reposting",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0049.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--f538e441-03ee-4895-9bec-e0e7c19ac76f",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416402Z",
+      "modified": "2025-03-31T13:55:58.416403Z",
+      "name": "Flooding and Mobbing",
+      "description": "Overwhelming discussions, comment sections, or platforms with unverified claims to drown out other voices and dominate the conversation.",
+      "stid_id": "T5.002",
+      "tactic_ref": "x-stid-tactic--b7bdda85-bb4f-4eaf-87ae-7ff2a0546b3d",
+      "objective_indicators": "- High volume of similar comments in a short period.; \n- Coordinated attacks on individuals or organizations online.",
+      "procedures": "- Coordinating mass posting of repetitive messages to dominate comment sections or discussion forums.  \n- Deploying trolls or bots to overwhelm targeted individuals or organizations with harassment and false claims.  \n- Using automation tools or scripts to flood platforms with unverified content in a short timeframe.  \n- Strategically targeting high-visibility content or discussions to drown out opposing voices and narratives.  \n- Amplifying negative engagement metrics, such as dislikes or hostile comments, to discredit or intimidate targets.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0049",
+          "name": "Flood Information Space",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0049.md"
+        },
+        {
+          "external_id": "T0049.005",
+          "name": "Conduct Swarming",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0049.005.md"
+        },
+        {
+          "external_id": "T0048",
+          "name": "Harass",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0048.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--6bb2a5f7-4cd3-4c82-ac86-3e5152af46ca",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416418Z",
+      "modified": "2025-03-31T13:55:58.416418Z",
+      "name": "Hashtag Hijacking",
+      "description": "Co-opting popular or trending hashtags to inject unverified claims into wider conversations and reach larger audiences.",
+      "stid_id": "T5.003",
+      "tactic_ref": "x-stid-tactic--b7bdda85-bb4f-4eaf-87ae-7ff2a0546b3d",
+      "objective_indicators": "- Unrelated or misleading content using a trending hashtag.; \n- Rapid association of unverified claims with popular topics.",
+      "procedures": "- Injecting unverified claims into conversations by using popular or trending hashtags unrelated to the content.  \n- Coordinating bot networks to flood hashtags with unverified claims, ensuring higher visibility in search results.  \n- Promoting misleading content under hijacked hashtags to exploit their existing audience reach.  \n- Creating confusion by mixing credible and false content under the same hashtag, diluting the original intent.  \n- Amplifying new or modified hashtags to redirect conversations toward unverified claims narratives.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0049.002",
+          "name": "Flood Existing Hashtag",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0049.002.md"
+        },
+        {
+          "external_id": "T0015.001",
+          "name": "Use Existing Hashtag",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0015.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--d651992a-0f59-4de7-87ca-c9c4d9c6d80a",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416431Z",
+      "modified": "2025-03-31T13:55:58.416432Z",
+      "name": "Suppress or Censor Content",
+      "description": "Removing, hiding, or de-prioritizing truthful content to limit its reach and prevent the dissemination of accurate information.",
+      "stid_id": "T5.004",
+      "tactic_ref": "x-stid-tactic--b7bdda85-bb4f-4eaf-87ae-7ff2a0546b3d",
+      "objective_indicators": "- Disappearance of content without clear policy violations.; \n- Reports of content removal from multiple users simultaneously.",
+      "procedures": "- Deleting or shadow banning legitimate content to suppress accurate information and limit its reach.  \n- Manipulating platform algorithms to downrank or deprioritize truthful content in search results and feeds.  \n- Exploiting reporting mechanisms to flag accurate content for removal under false pretenses.  \n- Concealing or obscuring truthful information by overwhelming it with irrelevant or misleading content.  \n- Blocking or restricting accounts that consistently share accurate information to silence opposing narratives.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0124",
+          "name": "Suppress Opposition",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0124.md"
+        },
+        {
+          "external_id": "T0123.001",
+          "name": "Delete Opposing Content",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0123.001.md"
+        },
+        {
+          "external_id": "T0123.002",
+          "name": "Block Content",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0123.002.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--5f14d049-a5db-4ca9-862a-8f2595c8ba72",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416444Z",
+      "modified": "2025-03-31T13:55:58.416444Z",
+      "name": "Clickbait Announcement",
+      "description": "Creating excitement and buzz around the release of information, such as a leak, to attract attention.",
+      "stid_id": "T5.005",
+      "tactic_ref": "x-stid-tactic--b7bdda85-bb4f-4eaf-87ae-7ff2a0546b3d",
+      "objective_indicators": "- Teasers promising significant revelations without delivering.; \n- Use of provocative language to entice clicks.",
+      "procedures": "- Publishing teasers or promotional content that overpromise significant revelations to generate curiosity and clicks.  \n- Using sensationalist or exaggerated language in titles and descriptions to entice audiences.  \n- Designing content to maximize click-through rates while providing little to no substantive information.  \n- Coordinating timed releases to create a buzz around fabricated or misleading information.  \n- Leveraging social media and targeted ads to amplify the visibility of clickbait announcements.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0016",
+          "name": "Create Clickbait",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0016.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--b6712a54-9d85-4867-9988-b01f43ccc30c",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416481Z",
+      "modified": "2025-03-31T13:55:58.416484Z",
+      "name": "Non-Human Posting",
+      "description": "Using automated posting at non-human rates and times to flood information channels and dominate visibility.",
+      "stid_id": "T5.006",
+      "tactic_ref": "x-stid-tactic--b7bdda85-bb4f-4eaf-87ae-7ff2a0546b3d",
+      "objective_indicators": "- Posts published at improbable times for humans.; \n- Extremely high frequency of content posting.",
+      "procedures": "- Deploying automation tools or bots to post content at rates far exceeding human capabilities.  \n- Scheduling posts to target multiple time zones simultaneously, ensuring continuous visibility.  \n- Maintaining rigid, repetitive posting patterns without variation to maximize output.  \n- Avoiding interaction with responses or comments to focus solely on content dissemination.  \n- Using scripts or APIs to flood platforms with unverified claims across multiple accounts and channels.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0146.007",
+          "name": "Automated Account Asset",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0146.007.md"
+        },
+        {
+          "external_id": "T0049.003",
+          "name": "Bots Amplify via Automated Forwarding and Reposting",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0049.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--a5a7ce9a-a455-4bfd-8056-f2e58f759074",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416497Z",
+      "modified": "2025-03-31T13:55:58.416498Z",
+      "name": "Exaggeration of Success",
+      "description": "Overstating the impact or reach of influence campaigns to gain more attention and amplify effects.",
+      "stid_id": "T5.007",
+      "tactic_ref": "x-stid-tactic--b7bdda85-bb4f-4eaf-87ae-7ff2a0546b3d",
+      "objective_indicators": "- Claims of widespread support without evidence.; \n- Fabricated statistics about campaign reach.",
+      "procedures": "- Publishing inflated metrics or statistics to exaggerate the reach and impact of influence campaigns.  \n- Fabricating testimonials, endorsements, or success stories to enhance the perceived effectiveness of a campaign.  \n- Claiming content has gone viral without providing verifiable engagement or viewership data.  \n- Amplifying false narratives about campaign success to attract additional attention and participation.  \n- Misrepresenting or selectively showcasing data to create the illusion of widespread support or influence.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "none",
+      "disarm_refs": [],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416509Z",
+      "modified": "2025-03-31T13:55:58.416510Z",
+      "name": "Impersonation and Misrepresentation",
+      "description": "Deceiving audiences by pretending to be someone else or misrepresenting identities to gain trust and spread unverified claims.",
+      "stid_id": "T6",
+      "response_strategy": "- Legal actions\n- Identity verification",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "TA16",
+          "name": "Establish Legitimacy",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA16.md"
+        },
+        {
+          "external_id": "T0143",
+          "name": "Persona Legitimacy",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0143.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--c03f9957-9845-4d40-a36c-f2cf1e0c9b36",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416546Z",
+      "modified": "2025-03-31T13:55:58.416547Z",
+      "name": "Identity Theft",
+      "description": "Using someone else's personal information without their consent to create deceptive accounts that spread unverified claims.",
+      "stid_id": "T6.001",
+      "tactic_ref": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "objective_indicators": "- Complaints from individuals about unauthorized use of their identity.; \n- Accounts posting content uncharacteristic of the person they represent.",
+      "procedures": "- Creating accounts that impersonate real individuals by using stolen personal details or images.  \n- Leveraging the credibility of the stolen identity to spread unverified claims under a trusted persona.  \n- Using stolen or unauthorized images to construct convincing fake profiles.  \n- Circumventing verification processes to maintain the appearance of legitimacy for the impersonated accounts.  \n- Exploiting the victim’s identity to gain trust and reach their existing networks or followers.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0143.003",
+          "name": "Impersonated Persona",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0143.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--6ceb9c5a-c91c-48b7-84f4-7bb5e12a63b1",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416561Z",
+      "modified": "2025-03-31T13:55:58.416562Z",
+      "name": "Impersonation",
+      "description": "Creating accounts or content that imitate real people or organizations, often with minor variations, to deceive audiences and lend false credibility.",
+      "stid_id": "T6.002",
+      "tactic_ref": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "objective_indicators": "- Slight variations in account names (e.g., @john_smith vs. @john_smiith).; \n- Mismatches between profile information and known details of the impersonated entity.",
+      "procedures": "- Creating accounts with minor variations in usernames or branding to mimic legitimate individuals or organizations.\n- Sending phishing emails designed to replicate official communications and deceive recipients.\n- Setting up fake customer service profiles to interact with users and gather sensitive information or spread unverified claims. \n- Spoofing domains in emails or websites to imitate official entities and mislead audiences.\n- Producing content that mirrors the style and tone of legitimate sources to enhance the credibility of false claims.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0143.003",
+          "name": "Impersonated Persona",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0143.003.md"
+        },
+        {
+          "external_id": "T0097",
+          "name": "Present Persona",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0097.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--c201283a-a573-4079-a2ed-bc1daaf2e635",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416574Z",
+      "modified": "2025-03-31T13:55:58.416575Z",
+      "name": "Catfishing",
+      "description": "Creating fictitious personas, often with elaborate backstories, to deceive targets into personal relationships or trust, facilitating the spread of unverified claims.",
+      "stid_id": "T6.003",
+      "tactic_ref": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "objective_indicators": "- Refusal to engage in real-time communication.; \n- Inconsistencies in personal stories or background.",
+      "procedures": "- Designing fictitious personas with detailed backstories and appealing characteristics to gain trust and establish relationships.  \n- Maintaining inconsistent or contradictory personal information across platforms to evade detection.  \n- Avoiding real-time verification methods, such as video calls or in-person meetings, to maintain anonymity.  \n- Using emotional manipulation to rapidly build personal connections with targets.  \n- Exploiting established trust to request personal information, financial assistance, or help spreading unverified claims.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0097.109",
+          "name": "Romantic Suitor Persona",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0097.109.md"
+        },
+        {
+          "external_id": "T0143.002",
+          "name": "Fabricated Persona",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0143.002.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--27b392e8-4ae6-4619-979a-457238f7e06f",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416588Z",
+      "modified": "2025-03-31T13:55:58.416591Z",
+      "name": "Create Fake Websites and News Sites",
+      "description": "Establishing websites that mimic legitimate sources, including similar design and URLs, to lend credibility to unverified claims and mislead readers.",
+      "stid_id": "T6.004",
+      "tactic_ref": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "objective_indicators": "- Websites with URLs similar to reputable sites but with minor differences.; \n- Lack of verifiable contact information or staff details.",
+      "procedures": "- Registering domains that closely resemble those of reputable news outlets to deceive readers.  \n- Mimicking the design, layout, and branding of legitimate websites to create a facade of credibility.  \n- Omitting or falsifying editorial staff information, contact details, or publication history to obscure accountability.  \n- Using self-signed or mismatched SSL certificates to simulate secure and trustworthy sites.  \n- Publishing fabricated or misleading content under the guise of legitimate journalism to spread unverified claims.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0098.001",
+          "name": "Create Inauthentic News Sites",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0098.001.md"
+        },
+        {
+          "external_id": "T0149.003",
+          "name": "Lookalike Domain",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0149.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--de6aed6f-d804-45ac-a24b-d7fc6c56a9f9",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416605Z",
+      "modified": "2025-03-31T13:55:58.416606Z",
+      "name": "Breadcrumb Technique",
+      "description": "Leaving clues and small pieces of information to build a unverified claim narrative that users will find and follow.",
+      "stid_id": "T6.005",
+      "tactic_ref": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "objective_indicators": "- Discovery of planted information leading to false conclusions.; \n- Pattern of subtle hints across platforms.",
+      "procedures": "- Strategically planting small, misleading pieces of information across platforms to encourage users to draw false conclusions.  \n- Designing content that subtly guides users toward unverified claims narratives through linked or connected clues.  \n- Staging data or evidence to create the illusion of authenticity and lead audiences to predetermined interpretations.  \n- Coordinating the release of clues in a sequence that builds momentum for the intended narrative.  \n- Exploiting user curiosity by providing just enough information to compel further investigation, directing them toward unverified claims.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "none",
+      "disarm_refs": [],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--af5ed59a-c592-4c04-921d-6a0f7c4ab352",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416618Z",
+      "modified": "2025-03-31T13:55:58.416618Z",
+      "name": "Use of Screenshots",
+      "description": "Using screenshots of emails, messages, or other communications to lend credibility to unverified claims.",
+      "stid_id": "T6.006",
+      "tactic_ref": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "objective_indicators": "- Circulation of screenshots without verifiable sources.; \n- Images that are difficult to authenticate.",
+      "procedures": "- Sharing screenshots of emails, messages, or communications that lack verifiable sources to support unverified claims.  \n- Editing or manipulating screenshots to alter the content or context of the depicted communications.  \n- Omitting metadata or identifying details that could confirm the authenticity of the screenshots.  \n- Using screenshots in isolation without providing corroborating evidence to enhance their credibility.  \n- Circulating fabricated screenshots to exploit the perception of visual evidence as trustworthy.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0086.004",
+          "name": "Aggregate Information into Evidence Collages",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0086.004.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--159cf20a-2679-41d8-9952-3498051f8529",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416632Z",
+      "modified": "2025-03-31T13:55:58.416633Z",
+      "name": "First-Person Narratives",
+      "description": "Using personal stories or testimonials to increase the legitimacy of the unverified claims.",
+      "stid_id": "T6.007",
+      "tactic_ref": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "objective_indicators": "- Accounts of experiences that cannot be verified.; \n- Emotional appeals through personal narratives.",
+      "procedures": "- Crafting personal stories or testimonials with emotional appeal to enhance the perceived legitimacy of unverified claims.  \n- Omitting verifiable details or sources to prevent fact-checking while focusing on relatability.  \n- Repeating similar narratives across multiple profiles to amplify their reach and create a false sense of authenticity.  \n- Employing scripted or coordinated language patterns to ensure consistency in disseminated stories.  \n- Using fabricated or anonymous personas to deliver first-person accounts that cannot be independently verified.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0097.100",
+          "name": "Individual Persona",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0097.100.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--3d983c5e-c4bb-4d5b-8d4c-1d0b331d3552",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416647Z",
+      "modified": "2025-03-31T13:55:58.416648Z",
+      "name": "Compromised Social Media Accounts",
+      "description": "Taking over social media accounts to spread unverified claims under a trusted identity.",
+      "stid_id": "T6.008",
+      "tactic_ref": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "objective_indicators": "- Uncharacteristic posts from known accounts.; \n- Reports of account breaches.",
+      "procedures": "- Gaining unauthorized access to social media accounts to exploit their established credibility for spreading unverified claims.  \n- Altering posting behavior to align with unverified claims narratives while maintaining the appearance of authenticity.  \n- Using the compromised accounts to share, like, or amplify false content to reach a broader audience.  \n- Preventing account recovery by changing login credentials or security settings.  \n- Leveraging the account's trust and followers to propagate unverified claims more effectively.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0150.005",
+          "name": "Compromised Asset",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0150.005.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--5d5e5397-0b4c-413c-8d56-8caae4ccfe68",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416658Z",
+      "modified": "2025-03-31T13:55:58.416659Z",
+      "name": "Website Defacement",
+      "description": "Altering websites to display unverified claims or misleading content.",
+      "stid_id": "T6.009",
+      "tactic_ref": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "objective_indicators": "- Legitimate websites showing altered content.; \n- Defacements with unverified claims messages.",
+      "procedures": "- Modifying website content to display unverified claims in place of legitimate information.  \n- Leaving overt messages or visual changes to signal defacement and draw attention to the altered content.  \n- Disrupting the original design, layout, or functionality of the website to emphasize the false narrative.  \n- Embedding unauthorized redirects to external sites promoting unverified claims.  \n- Exploiting vulnerabilities in website security to implement and sustain the defacement unnoticed.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0123",
+          "name": "Control Information Environment through Offensive Cyberspace Operations",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0123.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--8e7ebf13-5c2a-4f22-9686-f2902f57d685",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416670Z",
+      "modified": "2025-03-31T13:55:58.416671Z",
+      "name": "Email Compromise",
+      "description": "Gaining unauthorized access to email accounts to send unverified claims or phishing messages.",
+      "stid_id": "T6.010",
+      "tactic_ref": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "objective_indicators": "- Suspicious emails sent from trusted addresses.; \n- Complaints of unauthorized access.",
+      "procedures": "- Accessing email accounts without authorization to distribute unverified claims.  \n- Sending phishing or malicious emails that appear to originate from legitimate and trusted addresses.  \n- Setting up unauthorized email forwarding rules to intercept or redirect communications.  \n- Embedding malware or malicious links in attachments or emails sent from compromised accounts.  \n- Exploiting the trust associated with legitimate accounts to enhance the credibility of influence campaigns.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0150.005",
+          "name": "Compromised Asset",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0150.005.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--c6fe7cdc-96d4-4966-8e10-a5bac7fe7247",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416706Z",
+      "modified": "2025-03-31T13:55:58.416707Z",
+      "name": "App Compromise",
+      "description": "Altering legitimate apps to distribute unverified claims or gather user data.",
+      "stid_id": "T6.011",
+      "tactic_ref": "x-stid-tactic--91c45c3e-d2c0-4ca3-a870-055f56759e10",
+      "objective_indicators": "- Updates introducing unexpected permissions.; \n- Apps behaving unusually after updates.",
+      "procedures": "- Injecting malicious code into legitimate apps to distribute unverified claims or manipulate content.  \n- Releasing app updates that introduce unauthorized behaviors, such as displaying unverified claims or gathering sensitive user data.  \n- Modifying app permissions to request access to functions or data unrelated to the app’s original purpose.  \n- Using compromised apps to push notifications or in-app messages containing unverified claims.  \n- Exploiting user trust in the app’s legitimacy to propagate unverified claims or collect personal information covertly.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0150.005",
+          "name": "Compromised Asset",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0150.005.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--832cda04-9452-46ff-bfe9-2ed3e3d7a50e",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416716Z",
+      "modified": "2025-03-31T13:55:58.416717Z",
+      "name": "Exploitation of Divisive Issues",
+      "description": "Leveraging sensitive social, political, or cultural topics to sow discord and deepen societal divisions.",
+      "stid_id": "T7",
+      "response_strategy": "- Promoting unity\n- Countering polarizing content",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0079",
+          "name": "Divide",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0079.md"
+        },
+        {
+          "external_id": "T0081.004",
+          "name": "Identify Existing Fissures",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0081.004.md"
+        },
+        {
+          "external_id": "T0081.006",
+          "name": "Identify Wedge Issues",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0081.006.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--6d12bb3b-2904-4d82-9eb7-048fec9dd625",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416729Z",
+      "modified": "2025-03-31T13:55:58.416730Z",
+      "name": "Polarization",
+      "description": "Promoting extreme viewpoints and amplifying contentious issues to deepen divides and create an 'us vs. them' mentality within societies.",
+      "stid_id": "T7.001",
+      "tactic_ref": "x-stid-tactic--832cda04-9452-46ff-bfe9-2ed3e3d7a50e",
+      "objective_indicators": "- Content emphasizing 'us vs. them' narratives.; \n- Frequent use of emotionally charged language.",
+      "procedures": "- Creating and distributing content that promotes extreme viewpoints to provoke strong emotional reactions.  \n- Amplifying contentious issues through coordinated campaigns to polarize audiences further.  \n- Leveraging algorithms to foster echo chambers, ensuring users are primarily exposed to reinforcing viewpoints.  \n- Targeting specific groups with tailored messaging to exacerbate divisions and reinforce an 'us vs. them' mentality.  \n- Discrediting moderates or alternative perspectives to suppress balanced discourse and deepen ideological divides.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0135.004",
+          "name": "Polarise",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0135.004.md"
+        },
+        {
+          "external_id": "T0079",
+          "name": "Divide",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0079.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--36a93181-1469-4df2-8880-36326bc1c840",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416743Z",
+      "modified": "2025-03-31T13:55:58.416744Z",
+      "name": "Provocation",
+      "description": "Inciting strong emotional reactions, such as anger or fear, to manipulate behavior and distract from rational discourse.",
+      "stid_id": "T7.002",
+      "tactic_ref": "x-stid-tactic--832cda04-9452-46ff-bfe9-2ed3e3d7a50e",
+      "objective_indicators": "- Posts designed to anger or shock audiences.; \n- Use of provocative imagery or statements.",
+      "procedures": "- Crafting posts or messages with incendiary language or provocative imagery to elicit strong emotional responses.  \n- Deliberately introducing controversial topics to ignite arguments and distract from meaningful discourse.  \n- Deploying troll accounts to escalate conflicts and provoke heated interactions among users.  \n- Amplifying emotionally charged narratives to manipulate audience behavior and focus.  \n- Using fearmongering or inflammatory content to polarize communities and derail rational discussions.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0138.002",
+          "name": "Provoke",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0138.002.md"
+        },
+        {
+          "external_id": "T0115.002",
+          "name": "Post Violative Content to Provoke Takedown and Backlash",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0115.002.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--7790d848-f8ae-4910-a630-c14d6a14ecc8",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416759Z",
+      "modified": "2025-03-31T13:55:58.416760Z",
+      "name": "Rumor Spreading",
+      "description": "Circulating unverified or false information presented as rumors to create confusion and uncertainty among the public.",
+      "stid_id": "T7.003",
+      "tactic_ref": "x-stid-tactic--832cda04-9452-46ff-bfe9-2ed3e3d7a50e",
+      "objective_indicators": "- Lack of credible sources.; \n- Statements framed as questions to imply plausibility.",
+      "procedures": "- Initiating and disseminating unverified information framed as rumors to encourage speculation and sharing.  \n- Posing leading questions or vague statements to make false claims seem plausible without providing evidence.  \n- Leveraging social media and messaging platforms to spread rumors rapidly across networks.  \n- Exploiting the absence of immediate verification to prolong uncertainty and confusion.  \n- Amplifying rumors through coordinated accounts to increase visibility and perceived credibility.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0044",
+          "name": "Seed Distortions",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0044.md"
+        },
+        {
+          "external_id": "T0118",
+          "name": "Amplify Existing Narrative",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0118.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--448616a4-cb06-4345-a307-f28fac3cd60c",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416774Z",
+      "modified": "2025-03-31T13:55:58.416775Z",
+      "name": "Discrediting Sources",
+      "description": "Undermining trust in legitimate information providers, such as reputable media outlets or experts, to erode public confidence in accurate information.",
+      "stid_id": "T7.004",
+      "tactic_ref": "x-stid-tactic--832cda04-9452-46ff-bfe9-2ed3e3d7a50e",
+      "objective_indicators": "- Unfounded accusations against reputable media.; \n- Patterns of attacking fact-checkers or experts.",
+      "procedures": "- Launching campaigns to attack the personal or professional credibility of journalists, experts, or organizations.  \n- Spreading false or misleading information to cast doubt on the integrity of reputable entities.  \n- Fabricating or exaggerating scandals to discredit trusted sources and diminish their influence.  \n- Repeating narratives that question the reliability or motives of factual reporting to erode public trust.  \n- Amplifying isolated errors or biases to generalize distrust toward entire organizations or professions.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0075.001",
+          "name": "Discredit Credible Sources",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0075.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--bca1ae45-0cc9-48ca-913a-49c9d5f122b1",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416788Z",
+      "modified": "2025-03-31T13:55:58.416789Z",
+      "name": "Cancel Culture",
+      "description": "Using cancel culture trends to harass individuals or organizations, often leading to deplatforming or reputational damage.",
+      "stid_id": "T7.005",
+      "tactic_ref": "x-stid-tactic--832cda04-9452-46ff-bfe9-2ed3e3d7a50e",
+      "objective_indicators": "- Coordinated calls for boycotts or deplatforming.; \n- Amplification of past statements taken out of context.",
+      "procedures": "- Orchestrating social media campaigns to amplify controversial content, often presented out of context, to incite backlash.  \n- Coordinating calls for boycotts, firings, or deplatforming to damage the reputation or livelihood of targeted individuals or organizations.  \n- Utilizing targeted harassment and mob behavior to pressure platforms or employers into taking action against the target.  \n- Amplifying past statements or actions, often selectively or misleadingly, to provoke public outrage.  \n- Exploiting cancel culture dynamics to silence dissenting voices or eliminate competition under the guise of accountability.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0048.001",
+          "name": "Boycott/\"Cancel\" Opponents",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0048.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--df834cbb-572f-432a-9805-30e6e85a8f1f",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416797Z",
+      "modified": "2025-03-31T13:55:58.416800Z",
+      "name": "Psychological and Social Manipulation",
+      "description": "Exploiting human psychology and social dynamics to subtly influence perceptions, attitudes, and behaviors without the target's awareness.",
+      "stid_id": "T8",
+      "response_strategy": "- Breaking echo chambers\n- Promoting critical thinking",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0083",
+          "name": "Integrate Target Audience Vulnerabilities into Narrative",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0083.md"
+        },
+        {
+          "external_id": "T0102",
+          "name": "Leverage Echo Chambers/Filter Bubbles",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0102.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--0c790da0-e1d7-4178-a9c8-945a8327a408",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416815Z",
+      "modified": "2025-03-31T13:55:58.416816Z",
+      "name": "Echo Chambers",
+      "description": "Creating environments where users are only exposed to information and opinions that reinforce their existing beliefs, limiting exposure to differing viewpoints.",
+      "stid_id": "T8.001",
+      "tactic_ref": "x-stid-tactic--df834cbb-572f-432a-9805-30e6e85a8f1f",
+      "objective_indicators": "- Groups or forums with strict moderation against dissenting opinions.; \n- Algorithms reinforcing content based on past interactions.",
+      "procedures": "- Encouraging the formation of insular groups or communities that reinforce homogenous beliefs and exclude dissenting opinions.  \n- Exploiting algorithms to promote content that aligns with users' existing preferences, limiting exposure to differing viewpoints.  \n- Amplifying narratives that discourage engagement with opposing perspectives or alternative sources.  \n- Designing content strategies to reinforce confirmation bias within targeted audiences.  \n- Reducing cross-group interactions by fostering distrust or hostility toward outside viewpoints or communities.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0102",
+          "name": "Leverage Echo Chambers/Filter Bubbles",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0102.md"
+        },
+        {
+          "external_id": "T0081.001",
+          "name": "Find Echo Chambers",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0081.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--8ae3b592-1bdd-4087-bb35-91f767ed7739",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416829Z",
+      "modified": "2025-03-31T13:55:58.416830Z",
+      "name": "Social Proofing",
+      "description": "Presenting information as widely accepted or popular to encourage individuals to adopt the same beliefs or behaviors due to perceived social consensus.",
+      "stid_id": "T8.002",
+      "tactic_ref": "x-stid-tactic--df834cbb-572f-432a-9805-30e6e85a8f1f",
+      "objective_indicators": "- Claims of majority support without evidence.; \n- Fabricated metrics (likes, shares) to indicate popularity.",
+      "procedures": "- Inflating engagement metrics, such as likes, shares, and comments, using bots or coordinated activity to create a false sense of popularity.  \n- Crafting and disseminating testimonials or endorsements from unverifiable or fabricated sources to simulate social consensus.  \n- Promoting unverified claims as \"widely accepted\" without providing evidence to support the assertion.  \n- Leveraging fake polls, surveys, or user reviews to create the illusion of broad agreement or approval.  \n- Amplifying content through coordinated networks to give the impression of organic and widespread support.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "none",
+      "disarm_refs": [],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--91b38b7d-de97-4649-a493-f7c7c68a0b96",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416842Z",
+      "modified": "2025-03-31T13:55:58.416843Z",
+      "name": "Fear Appeals",
+      "description": "Using messages that evoke fear or anxiety to influence attitudes or behaviors, often by highlighting threats without providing solutions.",
+      "stid_id": "T8.003",
+      "tactic_ref": "x-stid-tactic--df834cbb-572f-432a-9805-30e6e85a8f1f",
+      "objective_indicators": "- Content highlighting threats without solutions.; \n- Emphasis on catastrophic outcomes.",
+      "procedures": "- Crafting messages that emphasize exaggerated or fabricated threats to provoke fear and anxiety.  \n- Presenting alarming statistics or worst-case scenarios without context or actionable solutions.  \n- Using emotionally charged language and imagery to heighten perceptions of danger.  \n- Amplifying content that focuses exclusively on negative outcomes to sustain a climate of fear.  \n- Repeating fear-inducing narratives across platforms to reinforce anxiety and influence behaviors.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0078",
+          "name": "Dismay",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0078.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--50522ca8-6017-4cc0-9c3c-5fa6af71a155",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416867Z",
+      "modified": "2025-03-31T13:55:58.416868Z",
+      "name": "Authority Fabrication",
+      "description": "Presenting false credentials or fabricated endorsements to gain trust and credibility, thereby making unverified claims more persuasive.",
+      "stid_id": "T8.004",
+      "tactic_ref": "x-stid-tactic--df834cbb-572f-432a-9805-30e6e85a8f1f",
+      "objective_indicators": "- Self-proclaimed experts without verifiable backgrounds.; \n- Misattribution of endorsements from reputable figures.",
+      "procedures": "- Producing fake credentials, endorsements, or affiliations to falsely establish authority and credibility.  \n- Creating profiles that claim ties to reputable organizations or institutions without legitimate backing.  \n- Misusing logos, seals of approval, or other visual markers of credibility to deceive audiences.  \n- Fabricating awards, recognitions, or titles to lend false prestige to individuals or entities.  \n- Amplifying false authority through coordinated campaigns to increase trust in unverified claims.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0045",
+          "name": "Use Fake Experts",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0045.md"
+        },
+        {
+          "external_id": "T0143.002",
+          "name": "Fabricated Persona",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0143.002.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--1e89a101-4041-4313-b406-6a6a0c98f72c",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416880Z",
+      "modified": "2025-03-31T13:55:58.416880Z",
+      "name": "Pressure Policy Makers",
+      "description": "Using coordinated efforts like spamming, calling, or signing petitions to pressure policymakers into certain actions.",
+      "stid_id": "T8.005",
+      "tactic_ref": "x-stid-tactic--df834cbb-572f-432a-9805-30e6e85a8f1f",
+      "objective_indicators": "- Mass emails or calls to officials.; \n- Online petitions with sudden surge in signatures.",
+      "procedures": "- Organizing mass communication campaigns, such as emails, calls, or messages, to overwhelm policymakers with uniform demands.  \n- Deploying automated scripts or bots to generate large volumes of emails or calls targeting officials.  \n- Creating and promoting petitions with fabricated or unverifiable signatures to exaggerate public support.  \n- Coordinating social media campaigns to tag and pressure policymakers, often using repetitive or pre-written messaging.  \n- Amplifying false narratives about public opinion to manipulate policymakers' perceptions and decisions.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0138",
+          "name": "Motivate to Act",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0138.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--0bdc0ec7-2385-437d-8bd1-4aed356b91bb",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416889Z",
+      "modified": "2025-03-31T13:55:58.416890Z",
+      "name": "Financial Incentivization and Coercion",
+      "description": "Using economic means, such as incentives or threats, to promote unverified claims or suppress opposition, influencing behavior through financial pressures.",
+      "stid_id": "T9",
+      "response_strategy": "- Economic sanctions\n- Legal actions",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0120",
+          "name": "Incentivize Sharing",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0120.md"
+        },
+        {
+          "external_id": "T0137",
+          "name": "Make Money",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0137.md"
+        },
+        {
+          "external_id": "T0017",
+          "name": "Conduct Fundraising",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0017.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--5ef16132-a572-4ee3-ac81-2c37aa744d71",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416907Z",
+      "modified": "2025-03-31T13:55:58.416908Z",
+      "name": "Paid Promotion",
+      "description": "Paying for advertising space or compensating influencers to spread unverified claims content, increasing its reach and perceived legitimacy.",
+      "stid_id": "T9.001",
+      "tactic_ref": "x-stid-tactic--0bdc0ec7-2385-437d-8bd1-4aed356b91bb",
+      "objective_indicators": "- Sponsored content lacking disclosure.; \n- Influencers promoting content inconsistent with their usual topics.",
+      "procedures": "- Funding advertisements or sponsored content to disseminate unverified claims, often without clear disclosure.  \n- Compensating influencers to promote disinformation, even if it deviates from their usual content or values.  \n- Targeting specific demographics with paid ads that contain misleading or manipulative information.  \n- Utilizing financial incentives to boost the visibility of false narratives on social media or other platforms.  \n- Designing sponsored content to mimic organic posts, increasing its perceived legitimacy among audiences.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0114",
+          "name": "Deliver Ads",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0114.md"
+        },
+        {
+          "external_id": "T0018",
+          "name": "Purchase Targeted Advertisements",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0018.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--7835069d-5676-4adf-8cf4-efb9850cbfd9",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416921Z",
+      "modified": "2025-03-31T13:55:58.416922Z",
+      "name": "Monetary Rewards for Sharing",
+      "description": "Offering financial incentives to individuals for disseminating unverified claims, motivating them to share content they might not otherwise endorse.",
+      "stid_id": "T9.002",
+      "tactic_ref": "x-stid-tactic--0bdc0ec7-2385-437d-8bd1-4aed356b91bb",
+      "objective_indicators": "- Referral programs tied to unverified claims content.; \n- Posts encouraging sharing in exchange for rewards.",
+      "procedures": "- Providing referral links or affiliate programs that reward users for sharing or driving traffic to unverified claims.  \n- Structuring pyramid-style schemes where participants earn financial rewards for recruiting others to disseminate disinformation.  \n- Offering direct payments or incentives to individuals for promoting specific content or narratives.  \n- Embedding compensation mechanisms within fringe sites to encourage widespread distribution of unverified claims.  \n- Leveraging social media or messaging platforms to recruit participants with promises of monetary rewards for content amplification.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0120",
+          "name": "Incentivize Sharing",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0120.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--e157dac9-3988-40ee-96e3-341f2617ccb1",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416934Z",
+      "modified": "2025-03-31T13:55:58.416935Z",
+      "name": "Economic Threats",
+      "description": "Using financial pressures, such as threats of boycotts or funding withdrawal, to coerce individuals or organizations into supporting influence or silencing opposition.",
+      "stid_id": "T9.003",
+      "tactic_ref": "x-stid-tactic--0bdc0ec7-2385-437d-8bd1-4aed356b91bb",
+      "objective_indicators": "- Boycott campaigns against entities not supporting a narrative.; \n- Threats of funding withdrawal.",
+      "procedures": "- Issuing threats of boycotts or funding withdrawal to pressure individuals or organizations into compliance or silence.  \n- Coordinating organized boycott campaigns targeting businesses or entities opposing specific narratives.  \n- Engaging in extortion or blackmail by leveraging financial vulnerabilities to coerce desired actions.  \n- Using leaked or fabricated communications to amplify perceived economic risks for dissenting positions.  \n- Spreading fear of financial repercussions to discourage opposition and ensure alignment with influence goals.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0137.005",
+          "name": "Extort",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0137.005.md"
+        },
+        {
+          "external_id": "T0139.003",
+          "name": "Deter",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0139.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--63a2a003-0b73-4be0-926c-04a14be35cae",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416946Z",
+      "modified": "2025-03-31T13:55:58.416947Z",
+      "name": "Funding Unverified Claims",
+      "description": "Raising funds under false pretenses to support influence activities, misleading donors about the true purpose of the fundraising.",
+      "stid_id": "T9.004",
+      "tactic_ref": "x-stid-tactic--0bdc0ec7-2385-437d-8bd1-4aed356b91bb",
+      "objective_indicators": "- Fundraisers with vague or misleading objectives.; \n- Lack of transparency in fund allocation.",
+      "procedures": "- Launching fundraising campaigns with vague or deceptive goals to gather resources for influence operations.  \n- Misrepresenting the intended use of funds to donors, masking their connection to spreading unverified claims.  \n- Concealing or obscuring the allocation of funds to prevent scrutiny or accountability.  \n- Utilizing crowdfunding platforms to funnel money into disinformation campaigns under false pretenses.  \n- Exploiting donor trust by redirecting contributions to activities that align with influence objectives rather than stated causes.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0017",
+          "name": "Conduct Fundraising",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0017.md"
+        },
+        {
+          "external_id": "T0014",
+          "name": "Prepare Fundraising Campaigns",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0014.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--01b617eb-d263-4d2a-8579-a9de150d35dc",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416976Z",
+      "modified": "2025-03-31T13:55:58.416977Z",
+      "name": "Cyber Operations Supporting Influence Operation",
+      "description": "Utilizing cyber tactics, such as hacking or malware, to enhance or enable influence efforts, often by obtaining or manipulating information unlawfully.",
+      "stid_id": "T10",
+      "response_strategy": "- Cybersecurity enhancements\n- Infrastructure disruption",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0123",
+          "name": "Control Information Environment through Offensive Cyberspace Operations",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0123.md"
+        },
+        {
+          "external_id": "T0089",
+          "name": "Obtain Private Documents",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0089.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--7c63d71f-2e39-48e4-8120-b607e45989ef",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.416996Z",
+      "modified": "2025-03-31T13:55:58.416997Z",
+      "name": "Hacking and Leaking",
+      "description": "Illegally accessing sensitive information through cyber intrusions and strategically releasing it to influence public opinion or discredit targets.",
+      "stid_id": "T10.001",
+      "tactic_ref": "x-stid-tactic--01b617eb-d263-4d2a-8579-a9de150d35dc",
+      "objective_indicators": "- Leaked documents appearing on fringe platforms.; \n- Claims of hacks by unknown or unverified groups.",
+      "procedures": "- Conducting cyber intrusions to gain unauthorized access to sensitive information from targeted systems.  \n- Strategically releasing stolen data through public platforms, dark web forums, or media outlets to influence narratives.  \n- Fabricating or selectively editing leaked information to align with specific disinformation objectives.  \n- Amplifying leaks through coordinated campaigns to maximize their impact on public opinion or discredit targets.  \n- Using anonymous or pseudonymous hacking groups to claim responsibility, obscuring the true origin of the activity.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0089",
+          "name": "Obtain Private Documents",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0089.md"
+        },
+        {
+          "external_id": "T0089.001",
+          "name": "Obtain Authentic Documents",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0089.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--6ca7afb2-f1fb-44a4-907c-12df867589fb",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417009Z",
+      "modified": "2025-03-31T13:55:58.417010Z",
+      "name": "Phishing Campaigns",
+      "description": "Sending deceptive communications to trick individuals into revealing personal information or credentials, which are then used to support influence efforts.",
+      "stid_id": "T10.002",
+      "tactic_ref": "x-stid-tactic--01b617eb-d263-4d2a-8579-a9de150d35dc",
+      "objective_indicators": "- Emails or messages with spoofed addresses.; \n- Links directing to fake login pages.",
+      "procedures": "- Crafting deceptive emails or messages that mimic legitimate entities to lure targets into revealing sensitive information.  \n- Using spoofed email addresses or domains to enhance the credibility of phishing attempts.  \n- Setting up fake login pages or credential harvesting websites designed to capture personal data.  \n- Targeting specific groups with tailored phishing campaigns to align with influence objectives.  \n- Leveraging stolen credentials from successful attacks to access systems or spread disinformation.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "none",
+      "disarm_refs": [],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--42110c54-cfd9-456a-940c-a889b066e49c",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417022Z",
+      "modified": "2025-03-31T13:55:58.417023Z",
+      "name": "Malware Distribution",
+      "description": "Spreading malicious software to compromise systems, steal data, or gain control over digital assets to facilitate influence activities.",
+      "stid_id": "T10.003",
+      "tactic_ref": "x-stid-tactic--01b617eb-d263-4d2a-8579-a9de150d35dc",
+      "objective_indicators": "- Unusual system behavior after opening files or links.; \n- Detection of known malware signatures.",
+      "procedures": "- Distributing malware via phishing emails, malicious attachments, or compromised downloads to infiltrate target systems.  \n- Deploying keyloggers, spyware, or other malicious tools to monitor user activity and gather sensitive information.  \n- Using malware to exfiltrate stolen data for crafting targeted disinformation or influence campaigns.  \n- Exploiting compromised systems to amplify disinformation, such as through botnet operations or unauthorized messaging.  \n- Gaining unauthorized control over digital assets to manipulate, disrupt, or facilitate influence operations.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0147.003",
+          "name": "Malware Asset",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0147.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--08659c65-e442-4d47-b706-d79434ef6696",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417050Z",
+      "modified": "2025-03-31T13:55:58.417052Z",
+      "name": "Denial-of-Service Attacks",
+      "description": "Overloading websites or online services to make them unavailable, preventing access to information or disrupting communications.",
+      "stid_id": "T10.004",
+      "tactic_ref": "x-stid-tactic--01b617eb-d263-4d2a-8579-a9de150d35dc",
+      "objective_indicators": "- Service outages coinciding with the release of critical information.; \n- Traffic patterns indicative of DDoS attacks.",
+      "procedures": "- Launching Distributed Denial-of-Service (DDoS) attacks to overwhelm targeted websites or services with excessive traffic.  \n- Disrupting access to critical information or communication platforms during key events or releases.  \n- Exploiting network vulnerabilities to amplify attack impact and sustain service outages.  \n- Coordinating attack patterns to coincide with disinformation campaigns, hindering counter-narratives.  \n- Using anonymous channels to claim responsibility, adding pressure or confusion to the targeted organization.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0123.003",
+          "name": "Destroy Information Generation Capabilities",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0123.003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--d28e184c-95b0-4536-9cf9-acb97c1b0998",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417060Z",
+      "modified": "2025-03-31T13:55:58.417061Z",
+      "name": "Strategic Timing and Coordination",
+      "description": "Planning the release and coordination of influence to maximize impact, often aligning with significant events or utilizing synchronized actions.",
+      "stid_id": "T11",
+      "response_strategy": "- Timed responses\n- Coordinated multi-platform actions",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0068",
+          "name": "Respond to Breaking News Event or Active Crisis",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0068.md"
+        },
+        {
+          "external_id": "T0119",
+          "name": "Cross-Posting",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0119.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--f060b5b3-fa64-43c5-be42-3abb5e1f0319",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417076Z",
+      "modified": "2025-03-31T13:55:58.417077Z",
+      "name": "Timed Releases",
+      "description": "Releasing unverified claims at specific times to influence events, capitalize on news cycles, or coincide with significant occurrences.",
+      "stid_id": "T11.001",
+      "tactic_ref": "x-stid-tactic--d28e184c-95b0-4536-9cf9-acb97c1b0998",
+      "objective_indicators": "- Content drops aligned with elections or significant events.; \n- Patterns of activity spikes during critical periods.",
+      "procedures": "- Strategically timing the release of unverified claims to align with significant events or news cycles for maximum impact.  \n- Coordinating content drops across multiple platforms to amplify reach and synchronize narratives.  \n- Leveraging metadata or scheduling tools to plan and execute precise timing for disinformation dissemination.  \n- Exploiting the heightened public attention around specific occurrences to insert false narratives into the conversation.  \n- Releasing claims during periods of high emotional engagement to influence audience reactions and behaviors effectively.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "none",
+      "disarm_refs": [],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--8c888244-2620-4c64-8e76-e01ef0336b21",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417092Z",
+      "modified": "2025-03-31T13:55:58.417093Z",
+      "name": "Coordinated Campaigns",
+      "description": "Synchronizing influence activities across multiple platforms or actors to create the appearance of widespread support or consensus.",
+      "stid_id": "T11.002",
+      "tactic_ref": "x-stid-tactic--d28e184c-95b0-4536-9cf9-acb97c1b0998",
+      "objective_indicators": "- Simultaneous posting by multiple accounts.; \n- Consistent messaging across different media.",
+      "procedures": "- Organizing simultaneous dissemination of identical content across multiple accounts to amplify unverified claims.  \n- Promoting the same narratives across various platforms to create the illusion of widespread agreement.  \n- Centralizing control over distributed accounts to ensure consistency and coordination in messaging.  \n- Synchronizing posting schedules to maximize visibility and engagement during targeted timeframes.  \n- Leveraging cross-platform interactions to reinforce narratives and enhance their perceived legitimacy.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0119",
+          "name": "Cross-Posting",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0119.md"
+        },
+        {
+          "external_id": "T0049.005",
+          "name": "Conduct Swarming",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0049.005.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--58c0c64c-b0d7-4ba3-8e89-f53ddec209af",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417105Z",
+      "modified": "2025-03-31T13:55:58.417106Z",
+      "name": "Sleeper Accounts Activation",
+      "description": "Activating dormant or long-established accounts to evade detection, using them to spread unverified claims when needed.",
+      "stid_id": "T11.003",
+      "tactic_ref": "x-stid-tactic--d28e184c-95b0-4536-9cf9-acb97c1b0998",
+      "objective_indicators": "- Accounts with long periods of inactivity suddenly becoming active.; \n- Historical analysis showing coordinated activation patterns.",
+      "procedures": "- Reactivating dormant accounts to disseminate unverified claims, leveraging their established age to appear credible.  \n- Posting coordinated content from multiple previously inactive accounts to amplify narratives and evade detection.  \n- Utilizing accounts with historical creation dates but minimal prior activity to bypass scrutiny.  \n- Strategically activating sleeper accounts in response to specific events or campaigns to maximize impact.  \n- Using reactivated accounts to engage with and amplify other disinformation efforts, reinforcing their legitimacy.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0150.002",
+          "name": "Dormant Asset",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0150.002.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--05582af0-1568-4fb5-8419-9bb9f0a26b80",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417121Z",
+      "modified": "2025-03-31T13:55:58.417121Z",
+      "name": "Event Hijacking",
+      "description": "Exploiting real-world events or crises to introduce unverified claims, leveraging heightened public interest and emotional responses.",
+      "stid_id": "T11.004",
+      "tactic_ref": "x-stid-tactic--d28e184c-95b0-4536-9cf9-acb97c1b0998",
+      "objective_indicators": "- Immediate dissemination of false information following an incident.; \n- Use of event-related keywords to spread unrelated narratives.",
+      "procedures": "- Leveraging event-related hashtags and keywords to insert unverified claims into public discussions.  \n- Rapidly disseminating false information immediately following high-profile incidents to exploit confusion and uncertainty.  \n- Crafting content that capitalizes on natural disasters, tragedies, or crises to evoke emotional reactions and amplify reach.  \n- Coordinating disinformation efforts to align with spikes in public interest during real-world events.  \n- Using fabricated or manipulated narratives to distort the understanding of events and steer public opinion.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0068",
+          "name": "Respond to Breaking News Event or Active Crisis",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0068.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--12c9f8b4-32d0-4db3-b3b8-fb43c0a36fc7",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417134Z",
+      "modified": "2025-03-31T13:55:58.417134Z",
+      "name": "Reviving Old Narratives",
+      "description": "Resurfacing outdated topics connected to current events to reignite interest or controversy.",
+      "stid_id": "T11.005",
+      "tactic_ref": "x-stid-tactic--d28e184c-95b0-4536-9cf9-acb97c1b0998",
+      "objective_indicators": "- Old stories recirculating during relevant new events.; \n- Increased activity around previously settled issues.",
+      "procedures": "- Reintroducing outdated stories or narratives by framing them as recent developments to align with current events.  \n- Amplifying previously debunked information to create renewed interest or confusion.  \n- Strategically correlating revived narratives with ongoing events to exploit public attention and relevance.  \n- Using coordinated campaigns to reignite controversy over matters that were previously resolved or dismissed.  \n- Recycling old content with updated context to manipulate perceptions and reinforce disinformation objectives.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0003",
+          "name": "Leverage Existing Narratives",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0003.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--1a1ecdac-0b19-46e7-902f-aa2ac59f82af",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417148Z",
+      "modified": "2025-03-31T13:55:58.417149Z",
+      "name": "Aligning with External Events",
+      "description": "Choosing timing based on external events like elections, referendums, or significant decisions.",
+      "stid_id": "T11.006",
+      "tactic_ref": "x-stid-tactic--d28e184c-95b0-4536-9cf9-acb97c1b0998",
+      "objective_indicators": "- Influence campaigns ramping up before key dates.; \n- Content tailored to upcoming events.",
+      "procedures": "- Intensifying disinformation campaigns in the lead-up to elections, referendums, or significant policy decisions.  \n- Crafting content specifically tailored to influence public opinion related to upcoming events.  \n- Coordinating spikes in activity or messaging to align with event timelines for maximum impact.  \n- Deploying strategic narratives to sway key demographics or undermine trust in opposing viewpoints.  \n- Exploiting heightened public engagement during external events to amplify disinformation reach and effectiveness.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0068",
+          "name": "Respond to Breaking News Event or Active Crisis",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0068.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--6141028e-6dfc-47cd-93a5-187e237c97c9",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417157Z",
+      "modified": "2025-03-31T13:55:58.417158Z",
+      "name": "Measure Effectiveness and Adaptation",
+      "description": "Assessing the impact of influence campaigns and adjusting strategies accordingly to improve effectiveness over time.",
+      "stid_id": "T12",
+      "response_strategy": "- Continuous monitoring\n- Adaptive strategies",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "TA12",
+          "name": "Assess Effectiveness",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA12.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--cef3f015-d702-4350-ad1b-5918deb6b733",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417171Z",
+      "modified": "2025-03-31T13:55:58.417171Z",
+      "name": "Monitor Behavior Changes",
+      "description": "Analyzing changes in the target audience's attitudes, opinions, or behaviors to gauge the influence efforts.",
+      "stid_id": "T12.001",
+      "tactic_ref": "x-stid-tactic--6141028e-6dfc-47cd-93a5-187e237c97c9",
+      "objective_indicators": "- Shifts in public opinion polls.; \n- Changes in social media sentiment.",
+      "procedures": "- Conducting surveys or polls to detect shifts in public opinion related to targeted narratives.  \n- Using social media sentiment analysis to track changes in attitudes and engagement with disinformation content.  \n- Monitoring increased interactions, such as likes, shares, and comments, on unverified claims to assess their impact.  \n- Observing offline behaviors, such as protests or changes in consumer actions, influenced by online campaigns.  \n- Analyzing audience feedback and discussion trends to refine and adapt influence strategies for greater effectiveness.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0133.001",
+          "name": "Behaviour Changes",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0133.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--7ae224e1-c8a3-463b-b378-16a6c27f0e2d",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417192Z",
+      "modified": "2025-03-31T13:55:58.417193Z",
+      "name": "Message Reach Analysis",
+      "description": "Evaluating how widely unverified claims content has spread across various platforms to assess its penetration and reach.",
+      "stid_id": "T12.002",
+      "tactic_ref": "x-stid-tactic--6141028e-6dfc-47cd-93a5-187e237c97c9",
+      "objective_indicators": "- High engagement metrics on unverified claims posts.; \n- Widespread sharing across different platforms.",
+      "procedures": "- Tracking key metrics such as shares, impressions, and views to measure the spread of unverified claims.  \n- Analyzing content propagation patterns across social networks to identify amplification sources.  \n- Leveraging analytics tools to assess audience penetration and engagement levels with the disinformation content.  \n- Mapping the geographic distribution of content reach to understand its spread and target audience.  \n- Monitoring cross-platform activity to gauge the overall effectiveness of the dissemination strategy.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0134.001",
+          "name": "Message Reach",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0134.001.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--5eda8d6a-0f2c-42d6-bb7a-e697edcfdb4e",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417205Z",
+      "modified": "2025-03-31T13:55:58.417205Z",
+      "name": "Social Media Engagement Tracking",
+      "description": "Monitoring likes, shares, comments, and other forms of interaction to determine audience engagement with unverified claims content.",
+      "stid_id": "T12.003",
+      "tactic_ref": "x-stid-tactic--6141028e-6dfc-47cd-93a5-187e237c97c9",
+      "objective_indicators": "- Increased likes, shares, and comments on unverified claims content.; \n- Growth in followers of influent accounts.",
+      "procedures": "- Tracking likes, comments, and shares to measure audience interaction with unverified claims content.  \n- Analyzing follower growth rates on accounts spreading disinformation to identify their influence.  \n- Identifying key influencers or accounts that significantly amplify the reach of disinformation narratives.  \n- Examining engagement patterns to pinpoint the tactics that successfully resonate with target audiences.  \n- Comparing engagement metrics across platforms to optimize future dissemination strategies.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "T0134.002",
+          "name": "Social Media Engagement",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0134.002.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-technique",
+      "id": "x-stid-technique--01111f12-77cd-4660-923d-5f5d2a6a98de",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417217Z",
+      "modified": "2025-03-31T13:55:58.417218Z",
+      "name": "Post-Mortem Analysis",
+      "description": "Reviewing the outcomes of influence campaigns to identify successes and failures, informing adjustments for future strategies.",
+      "stid_id": "T12.004",
+      "tactic_ref": "x-stid-tactic--6141028e-6dfc-47cd-93a5-187e237c97c9",
+      "objective_indicators": "- Internal communications discussing campaign successes and failures.; \n- Adjustments in tactics following evaluation.",
+      "procedures": "- Analyzing internal reports or documents evaluating the effectiveness of completed influence campaigns.  \n- Identifying successful tactics and failures to refine future strategies based on outcomes.  \n- Conducting discussions or debriefs to extract lessons learned and establish best practices.  \n- Reviewing data from A/B testing or experimental approaches to determine the most impactful methods.  \n- Using feedback from campaign execution to adapt and optimize strategies for subsequent operations.",
+      "response_strategy": "",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "partial",
+      "disarm_refs": [
+        {
+          "external_id": "T0133",
+          "name": "Measure Effectiveness",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/techniques/T0133.md"
+        },
+        {
+          "external_id": "TA12",
+          "name": "Assess Effectiveness",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA12.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    },
+    {
+      "type": "x-stid-tactic",
+      "id": "x-stid-tactic--796fe972-ec95-4693-8664-34d61f95c1fa",
+      "created_by_ref": "identity--f18bfdcd-60fc-4445-a727-367653d900be",
+      "created": "2025-03-31T13:55:58.417228Z",
+      "modified": "2025-03-31T13:55:58.417229Z",
+      "name": "Drive Offline Activity",
+      "description": "Initiating actions that move beyond the digital realm to influence real-world events or behaviors.",
+      "stid_id": "T13",
+      "response_strategy": "- Physical countermeasures\n- Community outreach",
+      "x_stid_framework": "x-stid-framework--908cfded-ccbe-49f1-8d98-7d157699b8a0",
+      "disarm_relation": "equivalent",
+      "disarm_refs": [
+        {
+          "external_id": "TA10",
+          "name": "Drive Offline Activity",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/blob/main/generated_pages/tactics/TA10.md"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--5b7d2a1e-3c4f-4e8a-9b6d-0f1e2d3c4b5a"
+      ]
+    }
+  ]
+}
